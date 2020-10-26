@@ -7,5 +7,3 @@ But one Christmas in 2017, I received a TI-89 Titanium, and there's no compariso
 Of course, that was back then. Now I've had the opportunity to program in Assembly language, which runs significantly faster and is more efficient in storage. I've also been given access to classes to program in C, Java, HTML, CSS, and JavaScript on a computer.
 
 And it is _from_ these experiences that I can tell you that _practicing programming on a TI-89 in youth is extremely valuable._ Not even kidding. It forms an incredible foundation about variables, loops, and fault management. So many of the techniques I use in programming today stem from my practice eradicating bugs on my calculator.
-
-> Most people program simple mathematical functions or basic time-savers. But not me; I push the limits. And I'm hoping to help train you. It's so difficult to find useful resources on programming in TI-BASIC. So I'm here. You can read some of this documentation and learn a thing or two.
